@@ -1,0 +1,13 @@
+<h2>Page de connexion</h2>
+<form [formGroup]="loginForm" (ngSubmit)="onSubmit()">
+  <label for="email">votre email</label>
+  <input type="text" formControlName="email">
+  <br>
+  <label for="Motdepasse">votre Mot de passe</label>
+  <input type="password" formControlName="password">
+  <br>
+  <button type="submit">enregistrer</button>
+
+</form>
+<p> email saisi {{loginForm.value.email}} </p>
+<p>password saisi {{loginForm.value.Password}} </p>
